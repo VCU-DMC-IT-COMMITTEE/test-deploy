@@ -160,13 +160,11 @@ const programPreviews = [
 ];
 
 const sundaySpotlight = {
-  name: "Kyree Currie",
-  highlight: "1st Place | Entrepreneur Active Ventures | VCU DaVinci Pitch Competition",
-  reason:
-    "This week's Sunday Spotlight is Kyree Currie. Kyree recently competed in the VCU DaVinci Pitch Competition, representing his establishment @reezy.studios against 18 other companies. He ranked first in the Entrepreneur Active Ventures category. What an achievement of excellence! We celebrate this milestone in your career journey with you, Kyree!",
-  quote:
-    "DMC has played a crucial role in my professional development along on this journey. Being able to understand and utilize the important skills of networking and having a clean image have carried me a long way in my entrepreneurial career",
-  flyer: "/images/spotlights/kyree-currie.jpg",
+  name: "Bola Orenuga",
+  highlight: "Mechanical Engineer at the Norfolk Naval Shipyard",
+  reason: "Today’s Sunday Spotlight is Bola Orenuga. Bola recently accepted the offer to work as a Mechanical Engineer at the Norfolk Naval Shipyard. What an achievement of excellence! We celebrate this milestone in your career journey with you, Bola!",
+  quote: "DMC has given me a community of peers that strive to do well for both themselves and those around them. By always putting my best foot forward, taking advantage of my opportunities, and going outside of my comfort zone.",
+  flyer: "/images/spotlights/bola-orenuga.jpg",
 };
 
 function CountUpNumber({ target }: { target: number }) {
